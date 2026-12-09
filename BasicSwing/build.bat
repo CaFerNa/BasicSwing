@@ -45,3 +45,7 @@ echo =======================================================
 echo ¡Proceso finalizado con exito! Puedes cerrar esta ventana.
 echo =======================================================
 pause
+
+rem  para comprimir todo el proyecto en un exe usar 7-Zip SFX
+rem  comprimir todo el contenido de la carpeta y unir el zip + modulo sfx + config.txt
+rem  copy /b 7zsd_All.sfx + config.txt + programa.7z MiProgramaPortable.exe
